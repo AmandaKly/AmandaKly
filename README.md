@@ -1,5 +1,5 @@
 <h1 align="center">Amanda Silva</h1>
-<h3 align="center">Desenvolvedora Full Stack</h3>
+<h3 align="center">Desenvolvedora de Software</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/amanda-kelly-7335ba2aa/">
