@@ -35,6 +35,7 @@
 <h3 align="center"><b>Projetos em produção</b></h3>
 
 <h6> 🌐 Sistemas em produção: (https://elasvidaleve.com.br/) | Sistema de gerenciamento de pedidos desenvolvido para a empresa Elas Vida Leve</h6>
+<h6> 🌐 Portfólio: (https://amandakly.github.io/portfolio/) | Página web desenvolvida com o intuito de fazer uma apresentação pessoal de minha pessoa</h6>
 
 ---
 <h3 align="center"><b>Mais Projetos Abaixo</b></h3>
